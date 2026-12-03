@@ -1,7 +1,7 @@
 {
  "1005003081834694": {
   "codigo": "PAGANI828",
-  "valor": "On order over USD 90.4 , get USD 9.05 off",
+  "valor": "On order over USD 90.4 , get USD 9.04 off",
   "minimo": "90.4",
   "fin": "2026-12-29 22:59:59"
  },
@@ -13,14 +13,14 @@
  },
  "1005006412902605": {
   "codigo": "PAGANI828",
-  "valor": "On order over USD 90.4 , get USD 9.05 off",
-  "minimo": "90.4",
+  "valor": "On order over USD 90.6 , get USD 9.06 off",
+  "minimo": "90.6",
   "fin": "2026-12-29 22:59:59"
  },
  "1005008403899431": {
   "codigo": "PAGANI828",
-  "valor": "On order over USD 90.4 , get USD 9.05 off",
-  "minimo": "90.4",
+  "valor": "On order over USD 90.6 , get USD 9.06 off",
+  "minimo": "90.6",
   "fin": "2026-12-29 22:59:59"
  },
  "1005008549979851": {
@@ -31,27 +31,39 @@
  },
  "1005008569163157": {
   "codigo": "PAGANI828",
-  "valor": "On order over USD 90.4 , get USD 9.04 off",
-  "minimo": "90.4",
+  "valor": "On order over USD 90.6 , get USD 9.06 off",
+  "minimo": "90.6",
   "fin": "2026-12-29 22:59:59"
  },
  "1005008906311591": {
   "codigo": "PAGANI828",
-  "valor": "On order over USD 90.4 , get USD 9.04 off",
-  "minimo": "90.4",
+  "valor": "On order over USD 90.6 , get USD 9.06 off",
+  "minimo": "90.6",
   "fin": "2026-12-29 22:59:59"
  },
  "1005011541763784": {
   "codigo": "V9OC07JRUP8Z",
-  "valor": "On order over USD 30.1 , get USD 2.26 off",
-  "minimo": "30.1",
+  "valor": "On order over USD 30.2 , get USD 2.26 off",
+  "minimo": "30.2",
   "fin": "2026-12-26 23:59:59"
+ },
+ "1005011605718643": {
+  "codigo": "I75AS4JE6EIB",
+  "valor": "On order over USD 102.6 , get USD 6.34 off",
+  "minimo": "102.6",
+  "fin": "2026-12-31 23:59:59"
  },
  "1005011763127333": {
   "codigo": "PAGANI828",
-  "valor": "On order over USD 90.4 , get USD 9.04 off",
-  "minimo": "90.4",
+  "valor": "On order over USD 90.6 , get USD 9.06 off",
+  "minimo": "90.6",
   "fin": "2026-12-29 22:59:59"
+ },
+ "1005012181655248": {
+  "codigo": "2026SMTDEC10",
+  "valor": "On order over USD 99.0 , get USD 10.00 off",
+  "minimo": "99.0",
+  "fin": "2026-12-31 23:59:59"
  },
  "1005012514569536": {
   "codigo": "MUNDO50",
