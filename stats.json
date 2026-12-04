@@ -1,5 +1,8 @@
 {
- "actualizado": "2026-12-04T18:05+00:00",
+ "actualizado": "2026-12-04T20:05+00:00",
+ "telegram": {
+  "seguidores": 4
+ },
  "tiktok": {
   "seguidores": 10,
   "usuario": "kabuzio_deal",
@@ -445,6 +448,7 @@
    "facebook": 1
   },
   "2026-12-04": {
+   "telegram": 4,
    "tiktok": 10,
    "pinterest": 0,
    "instagram": 24,
