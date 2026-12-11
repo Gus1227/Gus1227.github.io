@@ -68,8 +68,7 @@
   "1005012531457863",
   "1005012375358245",
   "1005009075593111",
-  "1005010439443239",
-  "1005012058763319"
+  "1005010439443239"
  ],
  "meta": true,
  "aviso_chat": 950723602,
@@ -78,6 +77,6 @@
  "aviso_fallo": "zernio.py",
  "carrusel_dia": "2026-12-11",
  "reserva_aviso": "Pinterest: no queda nada | Reels \ud83c\udfac: no queda nada",
- "reel_pend": null,
+ "reel_pend": "1005012058763319",
  "threads": "2026-12-10"
 }
