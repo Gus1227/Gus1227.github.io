@@ -11,6 +11,12 @@
   "minimo": "89.8",
   "fin": "2026-12-29 22:59:59"
  },
+ "1005005490146490": {
+  "codigo": "PNFB5RDZCHJN",
+  "valor": "On order over USD 80.4 , get USD 7.04 off",
+  "minimo": "80.4",
+  "fin": "2026-12-27 23:59:59"
+ },
  "1005006412902605": {
   "codigo": "PAGANI828",
   "valor": "On order over USD 89.8 , get USD 8.99 off",
@@ -53,10 +59,22 @@
   "minimo": "89.8",
   "fin": "2026-12-29 22:59:59"
  },
+ "1005011836942185": {
+  "codigo": "PNFB5RDZCHJN",
+  "valor": "On order over USD 80.4 , get USD 7.04 off",
+  "minimo": "80.4",
+  "fin": "2026-12-27 23:59:59"
+ },
  "1005012181655248": {
   "codigo": "2026SMTDEC10",
   "valor": "On order over USD 99.0 , get USD 10.00 off",
   "minimo": "99.0",
   "fin": "2026-12-31 23:59:59"
+ },
+ "1005012308659497": {
+  "codigo": "1Z9S2CP17X3T",
+  "valor": "On order over USD 89.4 , get USD 10.05 off",
+  "minimo": "89.4",
+  "fin": "2026-12-27 23:59:59"
  }
 }
